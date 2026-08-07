@@ -1,0 +1,7 @@
+Task,Variant,DatasetScope,BatchRows,ElapsedSeconds,Notes
+Input,Batch INSERT,approximately 300 million records,30000,11982.13,30 tables with 10 million records per table
+Select,Table scan without index,,,13.067,Exact SQL predicate and execution plan TODO
+Select,Indexed query,,,12.678,Exact index and SQL predicate TODO
+Select,Covering index COUNT,,,0.546,Exact covering index and COUNT statement TODO
+Update,After DECIMAL precision correction,,,144.76,"DECIMAL(12,2) caused data-truncation warnings; changed to DECIMAL(14,4)"
+

@@ -1,0 +1,3 @@
+# TODO: add the exact MySQL Python driver used by the original benchmark.
+# The available materials confirm Python and MySQL 8.4, but not the connector package.
+

@@ -1,0 +1,15 @@
+-- Confirmed schema-level facts:
+--   * 30 relational tables
+--   * 10,000,000 records per table in the completed dataset
+--   * approximately 300,000,000 records in total
+--   * a DECIMAL(12,2) field caused data-truncation warnings
+--   * that field was changed to DECIMAL(14,4)
+--
+-- TODO: restore the original table names, columns, keys, and indexes.
+-- The available materials do not contain enough detail to create an accurate
+-- executable schema. Do not substitute an invented game-transaction schema.
+--
+-- Confirmed field correction, with identifiers intentionally left unresolved:
+-- ALTER TABLE `<TODO_TABLE>`
+--     MODIFY COLUMN `<TODO_DECIMAL_COLUMN>` DECIMAL(14,4);
+
